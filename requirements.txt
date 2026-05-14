@@ -1,0 +1,6 @@
+tensorflow>=2.10.0
+music21>=8.1.0
+numpy>=1.23.0
+tqdm>=4.64.0
+matplotlib>=3.6.0
+pretty_midi>=0.2.9
